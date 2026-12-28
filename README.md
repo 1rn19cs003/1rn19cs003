@@ -37,7 +37,7 @@ Full-stack software engineer at **HashedIn by Deloitte**, building scalable web 
 
 <div align="center">
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=1rn19cs003&theme=tokyonight" alt="GitHub Stats" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=1rn19cs003&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F7F7&ring=00F7F7&fire=FF6D00&currStreakLabel=00F7F7" alt="GitHub Streak" />
+  <img width="48%" src="https://streak-stats.demolab.com/?user=1rn19cs003&starting_year=2020&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F7F7&ring=00F7F7&fire=FF6D00&currStreakLabel=00F7F7" alt="GitHub Streak" />
 </div>
 
 <div align="center">
